@@ -1,8 +1,13 @@
 # Welcome to the Simon Says wiki!
 
-### Myndir af samsetningu til prófana:
-
+### Mynd af samsetningu til prófana:
 <img src="https://github.com/Fridthjofurtumi/simonsays/blob/main/IMG_20201021_112817.jpg" width="480"/>
+
+### Mynd af 3d hönnun
+<img src="https://github.com/Fridthjofurtumi/simonsays/blob/main/verkefni%205%20verksmi%C3%B0ja.PNG" width="480"/>
+
+### Myndband af prófunum
+[Myndband](https://github.com/Fridthjofurtumi/simonsays/blob/main/VID_20201108_155223.mp4)
 
 ### Kóðinn:
 
