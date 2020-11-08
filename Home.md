@@ -1,9 +1,11 @@
-Welcome to the simonsays wiki!
+# Welcome to the Simon Says wiki!
 
-![](https://github.com/Fridthjofurtumi/simonsays/blob/main/IMG_20201021_112742.jpg)
+### Myndir af samsetningu til prófana:
 
+<img src="https://github.com/Fridthjofurtumi/simonsays/blob/main/IMG_20201021_112817.jpg" width="480"/>
 
-Code:
+### Kóðinn:
+
 ```
 /*************************************************
 * Simon Says game. Now with sound effects. 
