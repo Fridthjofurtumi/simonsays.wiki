@@ -6,6 +6,8 @@
 ### Mynd af 3d hönnun
 <img src="https://github.com/Fridthjofurtumi/simonsays/blob/main/verkefni%205%20verksmi%C3%B0ja.PNG" width="480"/>
 
+[3D model](https://github.com/Fridthjofurtumi/simonsays/blob/main/Mighty%20Inari-Albar.stl)
+
 ### Myndband af prófunum
 [Myndband](https://github.com/Fridthjofurtumi/simonsays/blob/main/VID_20201108_155223.mp4)
 
